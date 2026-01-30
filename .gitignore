@@ -1,0 +1,73 @@
+# Clojure / Leiningen
+target/
+.lein-*
+.nrepl-*
+.nrepl-port
+.nrepl-history
+pom.xml
+pom.xml.asc
+*.jar
+*.class
+/.lein-plugins/
+/.lein-failures
+/.lein-repl-history
+
+# Clojure CLI
+.cpcache/
+.clj-kondo/.cache/
+
+# REPL
+.socket-repl-port
+.rebel_readline_history
+
+# LSP / Language Server
+.lsp/
+.calva/
+.clj-kondo/.cache/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build artifacts
+out/
+classes/
+checkouts/
+
+# Compiled source
+*.com
+*.dll
+*.exe
+*.o
+*.so
+
+# Environment
+.env
+.env.local
